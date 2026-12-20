@@ -156,32 +156,25 @@ streamlit run app.py
 
 ![No Match Response](screenshots/no_match_response.png)
 
-## Demo Video
 
-Add your demo video link here:
-
-```text
-Demo Video: Your LinkedIn or Google Drive demo video link
-```
 
 ## GitHub Repository
 
 ```text
-https://github.com/abdinasir600s-a11y/CodeAlpha_FAQ_Chatbot
+https://github.com/nikhilajmera0123/CodeAlpha_FAQ_Chatbot_task2
 ```
 
 ## Author
 
-**Name:** Abdinasir Osman Warsame  
+**Name:** Nikhil Ajmera
 **Role:** CodeAlpha Artificial Intelligence Intern  
-**GitHub:** [abdinasir600s-a11y](https://github.com/abdinasir600s-a11y)
+**GitHub:** https://github.com/nikhilajmera0123
 
 ## CodeAlpha Acknowledgement
 
 This project was created as part of the CodeAlpha Artificial Intelligence
 Internship program.
 
-## Disclaimer
 
 This is a FAQ matching chatbot, not a generative AI chatbot. It does not use
 OpenAI API, Gemini API, or any paid AI API. The chatbot only compares a user's
